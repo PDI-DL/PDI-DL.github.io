@@ -11,6 +11,7 @@ import bevlogLogo from "../assets/logos/logo_bevlog-dark.png"
 import capesLogo from "../assets/logos/logo_capes.png";
 import fapergsLogo from "../assets/logos/logo_fapergs.png";
 import finepLogo from "../assets/logos/logo_finep.png";
+import memorialUniLogo from "../assets/logos/logo_memorial-uni.png";
 
 import "../style/components/MarqueeLogos.css";
 
@@ -26,7 +27,8 @@ export default function MarqueeLogos() {
         { image: bevlogLogo, className: "bevlog-logo", alt: "Bevlog logo" },
         { image: capesLogo, className: "capes-logo", alt: "Coordination for the Improvement of Higher Education Personnel logo" },
         { image: fapergsLogo, className: "fapergs-logo", alt: "Research Support Foundation of the State of Rio Grande do Sul logo" },
-        { image: finepLogo, className: "finep-logo", alt: "Financier of Studies and Projects logo" }
+        { image: finepLogo, className: "finep-logo", alt: "Financier of Studies and Projects logo" },
+        { image: memorialUniLogo, className: "memorialUni-logo", alt: "Public research university" }
     ]
 
     return (

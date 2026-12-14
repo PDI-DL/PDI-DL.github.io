@@ -70,6 +70,17 @@
     ],
     "msc": [
         {
+            "name": "Emanuel da Costa Silva",
+            "profilePic": "./team/members/Emanuel-da-Costa-Silva.jpg",
+            "specialties": "Computer Vision, Deep Learning, Underwater Imagery, Autonomous Navigation, Computational Imaging, Digital Image Processing",
+            "links": [
+                "https://emanuelcostas.github.io/",
+                "mailto:silva2004@hotmail.com",
+                "https://www.linkedin.com/in/emanuel-da-costa/",
+                "https://github.com/EmanuelCostaS"
+            ]
+        },
+        {
             "name": "Gustavo Pereira de Almeida",
             "profilePic": "./team/members/Gustavo-Pereira-de-Almeida.jpg",
             "specialties": "Computer Vision, Autonomous Navigation, Robotic Perception, Deep Learning ",
@@ -130,17 +141,6 @@
         }
     ],
     "undergraduate": [
-        {
-            "name": "Emanuel da Costa Silva",
-            "profilePic": "./team/members/Emanuel-da-Costa-Silva.jpg",
-            "specialties": "Computer Vision, Deep Learning, Underwater Imagery, Autonomous Navigation, Computational Imaging, Digital Image Processing",
-            "links": [
-                "https://emanuelcostas.github.io/",
-                "mailto:silva2004@hotmail.com",
-                "https://www.linkedin.com/in/emanuel-da-costa/",
-                "https://github.com/EmanuelCostaS"
-            ]
-        },
         {
             "name": "Guilherme Louro Mano Costa",
             "profilePic": "./team/members/Guilherme-Louro-Mano-Costa.jpg",
