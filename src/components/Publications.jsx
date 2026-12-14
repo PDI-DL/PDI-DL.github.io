@@ -2,6 +2,9 @@ import { useState } from "react";
 
 import arxivLogo from "../assets/logos/logo_arxiv.png"
 import i3eLogo from "../assets/logos/logo_i3e.png"
+import springerLogo from "../assets/logos/logo_springer-nature.png"
+import openReviewLogo from "../assets/logos/logo_open-review.png"
+import sbcLogo from "../assets/logos/logo_sbc.png"
 
 import PublicationsData from "../data/Publications.json";
 
@@ -67,11 +70,16 @@ export default function Publications() {
         const options = [
             ["arxiv.org", arxivLogo],
             ["ieee.org", i3eLogo],
+            ["springer.com", springerLogo],
+            ["openreview.net", openReviewLogo],
+            ["sbc.org", sbcLogo],
         ]
         for (let i = 0; i < options.length; i++){
             if (link.includes(options[i][0]))
                 return options[i];
         }
+        console.log(`> Image for ${link} not found, skipping it`)
+        return null
     }
 
     return (
@@ -95,11 +103,13 @@ export default function Publications() {
                             <div className="left">
                                 {article.paper.map((link, i) => {
                                     const info = getImgPath(link);
-                                    return (
-                                        <a href={link} key={i} className="card-tag" target="_blank">
-                                            <img src={info[1]} alt={`${info[0]} icon`}></img>
-                                        </a>
-                                    );
+                                    if (info){
+                                        return (
+                                            <a href={link} key={i} className="card-tag" target="_blank">
+                                                <img src={info[1]} alt={`${info[0]} icon`}></img>
+                                            </a>
+                                        );
+                                    }
                                 })}
                                 <span className="card-tag year">{article.year}</span>
                             </div>
