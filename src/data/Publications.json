@@ -1,5 +1,29 @@
 [
     {
+        "title": "C-Feat: A Compact Feature-Centric Network Shattering Training and Inference Latency in Underwater Vision",
+        "conference":"International Conference on Pattern Recognition (ICPR)",
+        "authors": "Emanuel C. Silva; Tatiana T. Schein; José D. G. Ramos; Felipe G. Oliveira; Paulo L. J. Drews-Jr",
+        "year": 2026,
+        "paper": ["https://link.springer.com/chapter/10.1007/978-3-032-31933-3_12"],
+        "abstract": "State-of-the-art Underwater Image Enhancement (UIE) methods effectively mitigate color cast and scattering but often rely on computationally intensive architectures (e.g., U-Nets). This creates significant latency and power consumption barriers for real-time robotic applications. To bridge this efficiency-fidelity gap, we propose C-Feat, a novel, lightweight feature-centric architecture designed for extreme efficiency. Departing from the standard heavy encoder-decoder paradigm, C-Feat utilizes a multi-scale feature extractor that integrates a SpecialConv module for dynamic statistics-based modulation, a Global-Scale Attention Mechanism (GSAM). These features feed into our custom parallel physics-based dehazing and residual enhancement heads (GRH), which are dynamically fused by a learned gating mechanism. This design achieves a dramatic breakthrough in speed: our method trains on the UIEB dataset in under half an hour and runs at approximately 280 FPS on a modern GPU. Despite its lightweight nature, C-Feat outperforms comparative methods on key no-reference metrics (UICM, BRISQUE, CLIP-AQI), demonstrating that physically-aware feature extractors can deliver high-fidelity enhancement suitable for resource-constrained platforms."
+    },
+    {
+        "title": "Perception Models in Harsh Domains: Detection and Depth in Underwater Images",
+        "conference":"ICRA 2026 Workshop, From Sea To Space: Advancing Perception in Harsh Domains",
+        "authors": "Gabriel De Lima Anastacio; Emanuel C. Silva; Eduardo Lawson da Silva; André Luiz Ditzel Burger; Stephanie Loi Brião; Tatiana Taís Schein; Paulo L. J. Drews-Jr",
+        "year": 2026,
+        "paper": ["https://openreview.net/forum?id=ZRClXtB5iW"],
+        "abstract": "Depth estimation and object detection are relevant tasks in computer vision. This work presents a comparative analysis of the perception models for the mentioned tasks in harsh underwater scenarios. In underwater applications such as autonomous navigation, environmental monitoring, and infrastructure inspection, the image degradation can result from light attenuation, scattering, and turbidity. Addressing these challenges requires robust perception models that operate in the constrained conditions, motivating in the evaluation of state-of-the-art approaches. Depth estimation is evaluated using the Marigold, Depth Anything V2, and Depth Anything V3 models. Furthermore, for object detection, architectures such as YOLOv8, YOLOv9, YOLOv10, YOLOv11, YOLOv26, and RF-DETR are utilized, as well as specialized approaches, FeatEnHancer, AMSP-UOD, AquaFeat, and AquaFeat+. The quantitative and qualitative analysis of models' performance and of insights, integrated geometric and semantic information for the perception of robotic systems in ocean exploration."
+    },
+    {
+        "title": "Feature-Centric Underwater Vision Models",
+        "conference":"Electronic Journal of Undergraduate Research on Computing",
+        "authors": "Emanuel C. Silva; Tatiana T. Schein; Paulo L. J. Drews-Jr",
+        "year": 2026,
+        "paper": ["https://journals-sol.sbc.org.br/index.php/reic/article/view/8511"],
+        "abstract": "Underwater image enhancement (UIE) models are often optimized for human visual perception, which does not necessarily translate to improved performance in automated vision tasks. This paper describes a consolidated research journey consisting of the AquaFeat ecosystem: a series of plug-and-play modules designed to enhance hierarchical features for downstream robotics tasks. We present the transition from AquaFeat, a detection-focused module, to AquaFeat+, which introduces global-scale attention for classification and tracking, and finally C-Feat. C-Feat integrates these feature-centric backbones into a Compact Model framework, achieving a remarkable inference speed of 280 FPS while maintaining state-of-the-art performance in complex underwater environments."
+    },
+    {
         "title": "AquaFeat+: an Underwater Vision Learning-based Enhancement Method for Object Detection, Classification, and Tracking",
         "conference":"IEEE International Conference on Advanced Robotics (ICAR)",
         "authors": "Emanuel C. Silva; Tatiana T. Schein; José D. G. Ramos; Eduardo L. Silva; Stephanie L. Brião; Felipe G. Oliveira; Paulo L. J. Drews-Jr",
